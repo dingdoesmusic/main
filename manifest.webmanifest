@@ -1,0 +1,14 @@
+{
+  "icons": [
+    {
+      "src": "website content/Images/Favicon/favicon_hero-img.png",
+      "type": "image/png",
+      "size": "192x192"
+    },
+    {
+      "src": "website content/Images/Favicon/favicon_hero-img.png",
+      "type": "image/png",
+      "size": "512x512"
+    }
+  ]
+}
